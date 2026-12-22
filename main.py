@@ -9,6 +9,7 @@ the screen went black, and it cannot be unsent.
 
 import os
 
+# v2: checked at 131 of 140 characters after the first run.
 LINE = (
     "Gary, I'm at 3%, so I sent Priya your location and the "
     "apology you drafted in March; she replied 'finally' as "
